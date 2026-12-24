@@ -1,6 +1,28 @@
 {
   "schemaVersion": 1,
   "sourceLocale": "ko",
-  "categories": [],
-  "tags": []
+  "categories": [
+    {
+      "id": "category-cbfe8731b32a37b30c297bb6",
+      "source": "토크노믹스",
+      "labels": {
+        "ko": "토크노믹스",
+        "en": "Tokenomics",
+        "ja": "トークノミクス"
+      },
+      "aliases": []
+    }
+  ],
+  "tags": [
+    {
+      "id": "tag-39a63441d299ae283fc245ed",
+      "source": "Popsicle",
+      "labels": {
+        "ko": "Popsicle",
+        "en": "Popsicle",
+        "ja": "Popsicle"
+      },
+      "aliases": []
+    }
+  ]
 }

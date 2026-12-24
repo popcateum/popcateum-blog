@@ -193,17 +193,11 @@ h3 {
   max-width: 210px;
 }
 .brand-mark {
-  width: 30px;
-  height: 32px;
-  display: grid;
-  place-items: center;
-  color: #fff;
-  background: #315bd6;
-  border-radius: 8px;
+  flex: none;
+  display: block;
 }
-.brand-mark .icon {
-  width: 21px;
-  height: 21px;
+:root[data-theme="dark"] .brand-mark {
+  filter: drop-shadow(0 0 1px rgb(255 255 255 / 75%));
 }
 .header-label {
   color: var(--muted);
@@ -1287,13 +1281,8 @@ kbd {
     max-width: 140px;
   }
   .brand-mark {
-    width: 26px;
-    height: 28px;
-    border-radius: 7px;
-  }
-  .brand-mark .icon {
-    width: 18px;
-    height: 18px;
+    width: 30px;
+    height: 30px;
   }
   .main-content {
     padding: 23px 22px 0;
@@ -1424,8 +1413,9 @@ kbd {
   .main-content {
     padding-inline: 16px;
   }
-  .brand > span:last-child {
-    max-width: 95px;
+  .header-inner .brand {
+    font-size: 14px;
+    gap: 5px;
   }
   .header-inner {
     gap: 4px;

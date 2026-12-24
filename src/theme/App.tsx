@@ -119,6 +119,15 @@ function Header({ data }: { data: PageData }) {
   const ui = copy(data.locale),
     dialog = useRef<HTMLDialogElement>(null),
     language = useRef<HTMLDetailsElement>(null);
+  const brandMark = (
+    <img
+      className="brand-mark"
+      src={`${data.base}/uploads/blog/popcateum.png`}
+      width={36}
+      height={36}
+      alt=""
+    />
+  );
   const [menuOpen, setMenuOpen] = useState(false);
   const close = () => {
     dialog.current?.close();
@@ -179,12 +188,12 @@ function Header({ data }: { data: PageData }) {
             <Icon name="menu" />
           </button>
           <a className="brand" href={data.home}>
-            <span className="brand-mark">
-              <Icon name="book" />
-            </span>
+            {brandMark}
             <span>{data.site.title}</span>
           </a>
-          <span className="header-label">Blog</span>
+          {!/\bblog$/i.test(data.site.title.trim()) && (
+            <span className="header-label">Blog</span>
+          )}
           <a className="header-search" href={data.search}>
             <Icon name="search" />
             <span>{ui.placeholder}</span>
@@ -245,9 +254,7 @@ function Header({ data }: { data: PageData }) {
       >
         <div className="drawer-heading">
           <span className="brand">
-            <span className="brand-mark">
-              <Icon name="book" />
-            </span>
+            {brandMark}
             {data.site.title}
           </span>
           <button className="icon-button" aria-label={ui.close} onClick={close}>
